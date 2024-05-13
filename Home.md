@@ -11,6 +11,6 @@ Estoy apuntando que sea pronto que esté mejor documentado, así como hacer en e
   * Ejemplos de acciones para Github para construir la imagen Docker y su publicación a Docker Hub o ECR
 * Soporte para OPCache
 
-Sin más, espero tener tiempo para continuar en breve y poder las características del proyecto y de algunas otras cosas sobre Symfony. 
+Sin más, espero tener tiempo para continuar en breve y poder ocuparme de las características del proyecto y de algunas otras cosas sobre Symfony. 
 
 ✌🏼
